@@ -1,0 +1,6 @@
+groq
+pydantic
+pypdf
+python-docx
+python-dotenv
+fontTools
